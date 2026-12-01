@@ -33,6 +33,7 @@ z-index:1000;
     height:50px;
     width:auto;
     display:block;
+    filter:invert(1);
 }
 
 .logo a{
