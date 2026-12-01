@@ -72,7 +72,7 @@ left:0;
 width:68%;
 height:calc(100vh - 120px);
 object-fit:cover;
-object-position:center 10%;
+object-position:center 30%;
 z-index:0;
 filter:grayscale(100%) brightness(.85) contrast(1.08);
 }
@@ -302,7 +302,7 @@ left:0;
 top:120px;
 width:100%;
 height:calc(100vh - 120px);
-object-position:center 10%;
+object-position:center 30%;
 }
 
 .hero::after{
